@@ -2,7 +2,7 @@
 
 On-chain investigation, crypto anti-fraud operations, and Python/SQL monitoring tooling. Previously 3 years in a permanent role as a full-stack software developer (Python, SQL, React, JavaScript) on a B2B SaaS platform.
 
-Sanitized, read-only investigations and reproducible public-RPC verification scripts are published below (active multi-chain monitors and ongoing collective DAO dispute files remain private).
+Sanitized, read-only investigations and reproducible public-RPC verification scripts are published below.
 
 ## Selected Public Repositories
 
